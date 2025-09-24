@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>El Faro - Negocios</title>
+  <!-- Fuentes -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@600&display=swap" rel="stylesheet" />
+  <style>
+    /* Reset básico */
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+
+    /* HEADER */
+    header {
+      background-color: #003366;
+      color: #fff;
+      padding: 1rem 1.5rem;
+    }
+    .header-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .logo-title {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .logo-title img {
+      height: 50px;
+    }
+    .logo-title h1 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      margin: 0;
+      font-size: 1.8rem;
+    }
+    .logo-title p {
+      margin: 0;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: #cfd8dc;
+    }
+
+    /* NAV */
+    nav {
+      background-color: #002244;
+      width: 100%;
+    }
+    nav ul {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0.5rem 1.5rem;
+      display: flex;
+      list-style: none;
+      justify-content: center;
+      gap: 2rem;
+    }
+    nav ul li a {
+      color: #cfd8dc;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 0.3rem 0.5rem;
+      border-radius: 5px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    nav ul li a.active,
+    nav ul li a:hover {
+      background-color: #004080;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    /* MAIN */
+    main {
+      max-width: 1200px;
+      margin: 2rem auto 4rem;
+      padding: 0 1.5rem;
+    }
+    main h2 {
+      font-family: 'Playfair Display', serif;
+      color: #003366;
+      text-align: center;
+      margin-bottom: 0.5rem;
+      font-size: 2rem;
+    }
+    .descripcion-noticias {
+      font-size: 1rem;
+      color: #555;
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+    }
+
+    .noticias-lista {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+    }
+    .tarjeta-noticia {
+      background: #f9f9f9;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgb(0 0 0 / 0.1);
+      padding: 1.5rem;
+      width: 100%;
+      max-width: 350px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease;
+    }
+    .tarjeta-noticia:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgb(0 0 0 / 0.15);
+    }
+
+    .tarjeta-noticia h3 {
+      margin-top: 0;
+      color: #002244;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+    }
+    .categoria {
+      font-weight: 700;
+      color: #007bff;
+      font-size: 0.9rem;
+      margin: 0.3rem 0 0.7rem 0;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .tarjeta-noticia p {
+      flex-grow: 1;
+      font-size: 0.95rem;
+      color: #444;
+      line-height: 1.4;
+      margin-bottom: 1rem;
+    }
+    .noticia-link {
+      align-self: flex-start;
+      background-color: #007bff;
+      color: white;
+      font-weight: 600;
+      border-radius: 25px;
+      padding: 0.5rem 1.2rem;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+      font-size: 0.95rem;
+    }
+    .noticia-link:hover {
+      background-color: #0056b3;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 1rem 1.5rem;
+      font-family: 'Open Sans', sans-serif;
+      font-size: 0.9rem;
+      margin-top: 4rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav ul {
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <div class="logo-title">
+        <img src="img/faro4.png" alt="Logo El Faro" />
+        <div>
+          <h1>El Faro</h1>
+          <p>Información clara y precisa</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="deportes.html">Deportes</a></li>
+      <li><a href="negocios.html" class="active">Negocios</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Noticias de Negocios</h2>
+      <p class="descripcion-noticias">
+        Explora las últimas noticias del mundo empresarial, incluyendo emprendimientos innovadores, cambios económicos y tecnologías emergentes que están transformando los negocios.
+      </p>
+
+      <div class="noticias-lista">
+        <article class="tarjeta-noticia">
+          <h3>Startup local crece</h3>
+          <span class="categoria">Emprendimiento</span>
+          <p>Una empresa joven logra financiamiento internacional y planea expandirse a nuevos mercados.</p>
+          <a href="https://www.emol.com/noticias/Economia/2025/08/23/startup-crecimiento-internacional.html" target="_blank" class="noticia-link">Leer más</a>
+        </article>
+
+        <article class="tarjeta-noticia">
+          <h3>Economía estable</h3>
+          <span class="categoria">Economía</span>
+          <p>Analistas pronostican un crecimiento del PIB del 3% este año, con señales de estabilidad en los mercados.</p>
+          <a href="https://www.latercera.com/pulso/noticia/proyecciones-pib-chile-2025/XYZ123/" target="_blank" class="noticia-link">Leer más</a>
+        </article>
+
+        <article class="tarjeta-noticia">
+          <h3>Innovación en negocios</h3>
+          <span class="categoria">Tecnología</span>
+          <p>Empresas adoptan nuevas herramientas digitales para aumentar su eficiencia y competitividad.</p>
+          <a href="https://www.infobae.com/tecno/2025/01/25/los-10-avances-tecnologicos-emergentes-de-2025-segun-el-mit-technology-review/" target="_blank" class="noticia-link">Leer más</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 El Faro - Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

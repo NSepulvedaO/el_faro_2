@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>El Faro — Inicio</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Fuentes -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@600&display=swap" rel="stylesheet" />
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="css/estilo.css" />
+  <style>
+    :root {
+      --faro-dark: #002244;
+      --faro-primary: #007bff;
+      --faro-accent: #0056b3;
+      --faro-light-bg: #f9f9f9;
+      --faro-text: #333333;
+    }
+
+    body {
+      background-color: var(--faro-light-bg);
+      color: var(--faro-text);
+      font-family: 'Open Sans', sans-serif;
+    }
+
+    h1, h2, h3, .lema, .categoria {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .bg-faro-dark { background-color: var(--faro-dark) !important; }
+    .bg-faro-primary { background-color: var(--faro-primary) !important; }
+    .bg-faro-accent { background-color: var(--faro-accent) !important; }
+    .text-faro { color: var(--faro-dark) !important; }
+
+    .btn-faro {
+      background-color: var(--faro-primary);
+      color: white;
+      font-weight: 600;
+      border-radius: 25px;
+      padding: 0.5rem 1.2rem;
+      transition: background-color 0.3s ease, transform 0.3s ease;
+      font-size: 0.95rem;
+      border: none;
+    }
+
+    .btn-faro:hover {
+      background-color: var(--faro-accent);
+      transform: scale(1.05);
+      color: white;
+    }
+
+    .card-modern {
+      background: #f9f9f9;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.3s ease;
+      height: 100%;
+    }
+
+    .card-modern:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+    }
+
+    .card-modern h3 {
+      color: var(--faro-dark);
+      font-weight: 700;
+    }
+
+    .categoria {
+      font-weight: 700;
+      color: var(--faro-primary);
+      font-size: 0.9rem;
+      text-transform: uppercase;
+    }
+
+    .descripcion-noticias {
+      font-size: 1rem;
+      color: #555;
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+    }
+
+    .logo { height: 50px; }
+
+    .lema {
+      margin: 0;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: #cfd8dc;
+    }
+
+    footer {
+      background-color: var(--faro-dark);
+      color: white;
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Aviso -->
+  <div class="alert alert-warning text-center mb-0 rounded-0">
+    ⚠️ ¡Nuevo diseño moderno disponible! Explora las noticias más destacadas.
+  </div>
+
+  <!-- Hero -->
+  <section class="hero-section" style="position: relative; background: url('img/noticia1.png') center center / cover no-repeat; height: 300px; display: flex; align-items: center; justify-content: center; color: white; margin-bottom: 2rem;">
+    <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.4);"></div>
+    <div style="position: relative; text-align: center; z-index: 1;">
+      <h1 style="font-size: 2.5rem; font-weight: bold; text-shadow: 1px 1px 4px rgba(0,0,0,0.6);">Noticias destacadas del día</h1>
+      <p style="font-size: 1.25rem; margin-top: 0.5rem;">Entérate de lo más relevante apenas entres al sitio</p>
+    </div>
+  </section>
+
+  <!-- Header -->
+  <header class="bg-faro-dark text-white py-4">
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between">
+      <div class="d-flex align-items-center gap-3">
+        <img src="img/faro4.png" alt="Logo El Faro" class="logo" />
+        <div>
+          <h1 class="m-0">El Faro</h1>
+          <p class="lema">Información clara y precisa</p>
+        </div>
+      </div>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-transparent mt-3 mt-md-0">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarMain">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link text-white" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="deportes.html">Deportes</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="negocios.html">Negocios</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contenido -->
+  <main class="container my-5">
+    <section>
+      <h2 class="text-faro text-center">Noticias Generales</h2>
+      <p class="descripcion-noticias">
+        Mantente informado con nuestras principales noticias del día. Aquí encontrarás los temas más relevantes en política, sociedad y tecnología.
+      </p>
+
+      <div class="row justify-content-center g-4">
+        <div class="col-md-4 d-flex">
+          <article class="card-modern">
+            <h3>Elecciones 2025</h3>
+            <span class="categoria">Política</span>
+            <p>El país se prepara para las elecciones presidenciales con nuevos candidatos y propuestas que marcarán el futuro.</p>
+            <a href="https://www.biobiochile.cl/noticias/bbcl-explica/bbcl-explica-notas/2025/08/23/quien-es-quien-en-la-papeleta-conoce-la-trayectoria-politica-de-los-candidatos-presidenciales-2025.shtml" target="_blank" class="btn-faro mt-auto">Leer más</a>
+          </article>
+        </div>
+        <div class="col-md-4 d-flex">
+          <article class="card-modern">
+            <h3>Clima extremo en el sur</h3>
+            <span class="categoria">Sociedad</span>
+            <p>Tormentas intensas afectan al sur del país, provocando evacuaciones y daños materiales en varias regiones.</p>
+            <a href="https://www.latercera.com/tendencias/noticia/lluvias-intensas-y-viento-que-lugares-de-chile-seran-mas-afectados-por-el-sistema-frontal-segun-el-tiempo/" target="_blank" class="btn-faro mt-auto">Leer más</a>
+          </article>
+        </div>
+        <div class="col-md-4 d-flex">
+          <article class="card-modern">
+            <h3>Nuevas tecnologías</h3>
+            <span class="categoria">Tecnología</span>
+            <p>La inteligencia artificial y la automatización están revolucionando el mundo del trabajo en todos los sectores.</p>
+            <a href="https://elpais.com/noticias/inteligencia-artificial/1/" target="_blank" class="btn-faro mt-auto">Leer más</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="separator my-5" style="height: 2px; background: var(--faro-primary);"></div>
+
+    <!-- Slider Bootstrap -->
+    <div id="carouselNoticias" class="carousel slide mb-5" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <a href="https://www.koncevisiontv.cl/web/matthei-arremete-contra-fa-caso-procultura/" target="_blank">
+            <img src="img/noticia1.png" class="d-block w-100 rounded" alt="Noticia 1">
+          </a>
+        </div>
+        <div class="carousel-item">
+          <a href="https://www.koncevisiontv.cl/web/candidatos-oficialistas-propuestas-fin-afp-aborto/" target="_blank">
+            <img src="img/noticia2.png" class="d-block w-100 rounded" alt="Noticia 2">
+          </a>
+        </div>
+        <div class="carousel-item">
+          <a href="https://www.koncevisiontv.cl/web/sergio-munoz-condenado-primer-caso-resuelto-en-escandalo-hermosilla/" target="_blank">
+            <img src="img/noticia3.png" class="d-block w-100 rounded" alt="Noticia 3">
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Video y Audio -->
+    <section class="section-alt mt-5">
+      <h3 class="text-faro mb-4">Video destacado</h3>
+      <div class="text-center mb-4">
+        <video width="520" height="440" controls>
+          <source src="media/videonoticias.mp4" type="video/mp4" />
+          Tu navegador no soporta la reproducción de video.
+        </video>
+      </div>
+
+      <h3 class="text-faro mb-4">Audio destacado</h3>
+      <div class="text-center mb-4">
+        <audio controls>
+          <source src="media/noticias.mp3" type="audio/mpeg" />
+          Tu navegador no soporta la reproducción de audio.
+        </audio>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-faro-dark text-white pt-5 pb-4 mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>Acerca de El Faro</h5>
+          <p>Medio independiente que ofrece información clara y verificada sobre los temas más relevantes del día.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Secciones</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="text-white">Inicio</a></li>
+            <li><a href="deportes.html" class="text-white">Deportes</a></li>
+            <li><a href="negocios.html" class="text-white">Negocios</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Contacto</h5>
+          <p>Email: contacto@elfaro.cl</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

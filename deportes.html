@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>El Faro - Deportes</title> <!-- Cambia el título según la sección -->
+  <!-- Fuentes -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@600&display=swap" rel="stylesheet" />
+  <style>
+    /* Reset básico */
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+
+    /* HEADER */
+    header {
+      background-color: #003366;
+      color: #fff;
+      padding: 1rem 1.5rem;
+    }
+    .header-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .logo-title {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .logo-title img {
+      height: 50px;
+    }
+    .logo-title h1 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      margin: 0;
+      font-size: 1.8rem;
+    }
+    .logo-title p {
+      margin: 0;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: #cfd8dc;
+    }
+
+    /* NAV */
+    nav {
+      background-color: #002244;
+      width: 100%;
+    }
+    nav ul {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0.5rem 1.5rem;
+      display: flex;
+      list-style: none;
+      justify-content: center;
+      gap: 2rem;
+    }
+    nav ul li a {
+      color: #cfd8dc;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 0.3rem 0.5rem;
+      border-radius: 5px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    nav ul li a.active,
+    nav ul li a:hover {
+      background-color: #004080;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    /* MAIN */
+    main {
+      max-width: 1200px;
+      margin: 2rem auto 4rem;
+      padding: 0 1.5rem;
+    }
+    main h2 {
+      font-family: 'Playfair Display', serif;
+      color: #003366;
+      text-align: center;
+      margin-bottom: 0.5rem;
+      font-size: 2rem;
+    }
+    .descripcion-noticias {
+      font-size: 1rem;
+      color: #555;
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+    }
+
+    .noticias-lista {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+    }
+    .tarjeta-noticia {
+      background: #f9f9f9;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgb(0 0 0 / 0.1);
+      padding: 1.5rem;
+      width: 100%;
+      max-width: 350px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease;
+    }
+    .tarjeta-noticia:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgb(0 0 0 / 0.15);
+    }
+
+    .tarjeta-noticia h3 {
+      margin-top: 0;
+      color: #002244;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+    }
+    .categoria {
+      font-weight: 700;
+      color: #007bff;
+      font-size: 0.9rem;
+      margin: 0.3rem 0 0.7rem 0;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .tarjeta-noticia p {
+      flex-grow: 1;
+      font-size: 0.95rem;
+      color: #444;
+      line-height: 1.4;
+      margin-bottom: 1rem;
+    }
+    .noticia-link {
+      align-self: flex-start;
+      background-color: #007bff;
+      color: white;
+      font-weight: 600;
+      border-radius: 25px;
+      padding: 0.5rem 1.2rem;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+      font-size: 0.95rem;
+    }
+    .noticia-link:hover {
+      background-color: #0056b3;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 1rem 1.5rem;
+      font-family: 'Open Sans', sans-serif;
+      font-size: 0.9rem;
+      margin-top: 4rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav ul {
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <div class="logo-title">
+        <img src="img/faro4.png" alt="Logo El Faro" />
+        <div>
+          <h1>El Faro</h1>
+          <p>Información clara y precisa</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="deportes.html" class="active">Deportes</a></li>
+      <li><a href="negocios.html">Negocios</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Noticias Deportivas destacadas</h2>
+      <p class="descripcion-noticias">
+        Mantente al día con las noticias deportivas más importantes. Encuentra aquí los temas más relevantes y los enlaces a las historias que no te puedes perder.
+      </p>
+
+      <div class="noticias-lista">
+        <article class="tarjeta-noticia">
+          <h3>Final de la Copa</h3>
+          <span class="categoria">Fútbol</span>
+          <p>El equipo local se coronó campeón tras un emocionante partido que mantuvo en vilo a la afición.</p>
+          <a href="https://www.mundodeportivo.com/futbol/20250425/1002452348/final-copa-rey-real-madrid-barcelona-directo-ultima-hora-polemica-planton-comunicado-madrid-reaccion-arbitros-vivo.html" target="_blank" class="noticia-link">Leer más</a>
+        </article>
+
+        <article class="tarjeta-noticia">
+          <h3>Maratón anual</h3>
+          <span class="categoria">Atletismo</span>
+          <p>La edición 2025 reunió a más de 5,000 participantes de todo el país en una jornada deportiva inolvidable.</p>
+          <a href="https://www.biobiochile.cl/noticias/deportes/mas-deportes/2025/04/28/chile-en-el-podio-y-superando-al-local-argentina-los-5-oros-del-pais-en-el-sudamericano-de-atletismo.shtml" target="_blank" class="noticia-link">Leer más</a>
+        </article>
+
+        <article class="tarjeta-noticia">
+          <h3>Campeonato de tenis</h3>
+          <span class="categoria">Tenis</span>
+          <p>Las principales figuras del tenis nacional se enfrentan por el título del torneo más importante del año.</p>
+          <a href="https://espndeportes.espn.com/tenis/nota/_/id/15571722/con-alcaraz-sinner-djokovic-asi-quedo-el-cuadro-principal-del-us-open-2025-nueva-york-grand-slam" target="_blank" class="noticia-link">Leer más</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 El Faro - Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
